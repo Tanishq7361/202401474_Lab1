@@ -20,7 +20,7 @@ private:
 
             if (nums[mid] == target) {
                 ans = mid;
-                high = mid - 2;
+                high = mid - 1;
             }
             else if (nums[mid] < target) {
                 low = mid + 1;
